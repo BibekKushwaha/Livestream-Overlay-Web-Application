@@ -1,0 +1,79 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/dist/
+/build/
+.env
+.env.local
+.env.*.local
+
+# Vite / Next / TypeScript
+/.vite
+/.parcel-cache
+/.turbo
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+*.pyc
+.venv/
+venv/
+backend/venv/
+.env
+
+# Virtualenv
+.Python
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+*.sqlite3
+*.db
+*.tgz
+*.zip
+*.bak
+
+# TLS / Keys
+*.pem
+*.key
+
+# JetBrains
+out/
+
+# Optional: OS generated files
+Thumbs.db
+
+# Frontend build artifacts
+/frontend/dist/
+/frontend/build/
+
+# Backend build artifacts
+/backend/build/
+
+# Test output
+/.nyc_output/
+
+# Ignore compiled frontend types
+/frontend/src/**/*.d.ts
